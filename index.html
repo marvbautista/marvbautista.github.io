@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marvin Bautista portfolio</title>
+<meta name="claude:search" content="A one-page engineering portfolio for an AI and automation engineer and former startup CTO. It presents case studies of production AI agents (WhatsApp, voice, internal assistant), automation pipelines and infrastructure, with stacks, results and problems solved. Clean white page with a green headline band and an architecture diagram; also called a developer portfolio, personal site or resume website.">
+<meta name="description" content="Marvin Bautista: AI and automation engineer, former startup CTO. Production AI agents on WhatsApp and phone, n8n automation, TypeScript and Node.js, infrastructure.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07130d);--ink:light-dark(#0b0b10,#e8f3ec);--soft:light-dark(#4a4f57,#a9bdb1);--line:light-dark(#e3e6ea,#1c2d23);--mist:light-dark(#eafaf2,#0d2017);--green:#00a862;--gdeep:light-dark(#007a47,#3fd690);--card:light-dark(#ffffff,#0b1a12)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:12px}
+h3{font-size:22px}
+p{margin:0 0 12px}
+a{color:var(--gdeep)}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.lead{color:var(--soft);font-size:17px;max-width:62ch}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-family:"Space Grotesk",sans-serif;font-size:18px;margin-right:auto}
+nav .links{display:flex;gap:18px}
+nav .links a{color:var(--ink);text-decoration:none;font-size:15px;padding:8px 0}
+nav .links a:hover{color:var(--gdeep)}
+</style>
+<nav><div class="wrap"><b>Marvin Bautista</b><div class="links scroll"><a href="#work">Work</a><a href="#stories">Problems solved</a><a href="#how">How I work</a><a href="#contact">Contact</a></div></div></nav>
+
+<style>
+.hero{background:var(--green);color:#03140b}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(36px,5.4vw,56px);color:#03140b}
+.hero .sub{font-size:18px;max-width:46ch;margin:16px 0 24px;color:#06301b}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;font-weight:600;text-decoration:none;background:#03140b;color:#fff}
+.btn.alt{background:transparent;color:#03140b;border:2px solid #03140b}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.diagram{background:#f4fff9;border-radius:16px;padding:14px;box-shadow:0 18px 40px rgba(0,40,20,.25)}
+.diagram svg{width:100%;height:auto;display:block}
+.cap{font-size:13px;color:#06301b;margin-top:10px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <h1>I build AI agents that talk to real customers, and the systems that keep them running.</h1>
+    <p class="sub">AI and automation engineer. Former startup CTO. Based in Manila, working remotely with teams in the US and Latin America.</p>
+    <div class="btns">
+      <a class="btn" href="#work">See the work</a>
+      <a class="btn alt" href="https://github.com/marvbautista">GitHub</a>
+      <a class="btn alt" href="https://www.linkedin.com/in/mabautista/">LinkedIn</a>
+    </div>
+  </div>
+  <figure style="margin:0">
+    <div class="diagram">
+      <svg viewBox="0 0 560 330" role="img" aria-label="Flow of the WhatsApp sales agent: an ad lead messages WhatsApp, the agent service qualifies it with Claude, books a call through the CRM, and hands off to a person when needed">
+        <defs>
+          <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#0b0b10"/></marker>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#00c272"/><stop offset="1" stop-color="#00995a"/></linearGradient>
+        </defs>
+        <g font-family="Inter,sans-serif" font-size="13" fill="#0b0b10">
+          <rect x="10" y="30" width="120" height="56" rx="10" fill="#fff" stroke="#0b0b10" stroke-width="1.5"/>
+          <text x="70" y="55" text-anchor="middle" font-weight="600">Ad lead</text>
+          <text x="70" y="73" text-anchor="middle" font-size="12" fill="#4a4f57">Instagram / Meta ad</text>
+
+          <rect x="10" y="132" width="120" height="56" rx="10" fill="#fff" stroke="#0b0b10" stroke-width="1.5"/>
+          <text x="70" y="157" text-anchor="middle" font-weight="600">WhatsApp</text>
+          <text x="70" y="175" text-anchor="middle" font-size="12" fill="#4a4f57">Meta Cloud API</text>
+
+          <rect x="190" y="104" width="180" height="112" rx="14" fill="url(#g1)"/>
+          <rect x="190" y="104" width="180" height="20" rx="10" fill="#ffffff" opacity=".18"/>
+          <text x="280" y="142" text-anchor="middle" font-weight="600" fill="#fff" font-size="15">Agent service</text>
+          <text x="280" y="162" text-anchor="middle" fill="#eafff4" font-size="12">TypeScript · 21 modules</text>
+          <text x="280" y="180" text-anchor="middle" fill="#eafff4" font-size="12">Claude · voice notes</text>
+          <text x="280" y="198" text-anchor="middle" fill="#eafff4" font-size="12">1,061 tests</text>
+
+          <rect x="430" y="30" width="120" height="56" rx="10" fill="#fff" stroke="#0b0b10" stroke-width="1.5"/>
+          <text x="490" y="55" text-anchor="middle" font-weight="600">CRM booking</text>
+          <text x="490" y="73" text-anchor="middle" font-size="12" fill="#4a4f57">real free slots</text>
+
+          <rect x="430" y="132" width="120" height="56" rx="10" fill="#fff" stroke="#0b0b10" stroke-width="1.5"/>
+          <text x="490" y="157" text-anchor="middle" font-weight="600">Follow-ups</text>
+          <text x="490" y="175" text-anchor="middle" font-size="12" fill="#4a4f57">day 2 and day 5</text>
+
+          <rect x="430" y="234" width="120" height="56" rx="10" fill="#fff" stroke="#0b0b10" stroke-width="1.5"/>
+          <text x="490" y="259" text-anchor="middle" font-weight="600">Human handoff</text>
+          <text x="490" y="277" text-anchor="middle" font-size="12" fill="#4a4f57">Telegram alert</text>
+
+          <rect x="190" y="252" width="180" height="48" rx="10" fill="#0b0b10"/>
+          <text x="280" y="281" text-anchor="middle" fill="#fff" font-size="12">Kill switch · caps · opt-out</text>
+
+          <g stroke="#0b0b10" stroke-width="1.6" fill="none" marker-end="url(#ar)">
+            <path d="M70 86V128"/>
+            <path d="M130 160H186"/>
+            <path d="M370 130C400 120 400 70 426 62"/>
+            <path d="M370 160H426"/>
+            <path d="M370 190C400 200 400 250 426 258"/>
+          </g>
+          <path d="M280 216V248" stroke="#0b0b10" stroke-width="1.6" stroke-dasharray="4 4"/>
+        </g>
+      </svg>
+    </div>
+    <figcaption class="cap">The WhatsApp sales agent: answers ad leads in Spanish, qualifies them, books a call and hands off to a person when needed.</figcaption>
+  </figure>
+</div></header>
+
+<style>
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:0;border-bottom:1px solid var(--line)}
+.figs div{padding:22px 16px;border-right:1px solid var(--line)}
+.figs div:last-child{border-right:0}
+.figs b{display:block;font-family:"Space Grotesk",sans-serif;font-size:clamp(28px,3.4vw,40px);line-height:1;color:var(--gdeep)}
+.figs span{font-size:14px;color:var(--soft)}
+</style>
+<section class="wrap figs" aria-label="Key figures, April to December 2026">
+  <div><b>10</b><span>production systems built and run</span></div>
+  <div><b>~1,130</b><span>commits across 5 repositories</span></div>
+  <div><b>1,061</b><span>automated tests on the largest service</span></div>
+  <div><b>~60</b><span>scheduled n8n jobs, self-hosted</span></div>
+  <div><b>25+</b><span>upgrades, each with a rehearsed rollback</span></div>
+</section>
+
+<style>
+.case{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(20px,4vw,48px);padding-block:32px;border-top:1px solid var(--line)}
+.case:first-of-type{border-top:0}
+.case .meta{font-size:14px;color:var(--soft);margin-top:8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--mist);color:var(--ink)}
+.case dl{margin:0;display:grid;gap:12px}
+.case dt{font-weight:600;font-size:14px;color:var(--gdeep)}
+.case dd{margin:0}
+.case ul{margin:4px 0 0;padding-left:20px}
+.case li{margin-bottom:4px}
+@media(max-width:760px){.case{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work" class="band"><div class="wrap">
+  <h2>Work</h2>
+  <p class="lead">From September 2025 to December 2026 I was CTO of Agent Supply, a small AI automation startup, and its main hands-on engineer. I designed, built, tested, deployed and ran these systems on real leads and real phone numbers. The company closed because it hadn't found paying clients yet; the founder is a reference. Client and lead details are left out on purpose.</p>
+  <div id="cases"></div>
+</div></section>
+
+<style>
+.stories{background:var(--mist)}
+.sgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:20px}
+.story{background:var(--card);border-radius:12px;padding:20px;border:1px solid var(--line)}
+.story h3{font-size:18px;margin-bottom:10px}
+.story p{font-size:15px;margin-bottom:8px}
+.story .res{font-weight:600;color:var(--gdeep);margin:0}
+</style>
+<section id="stories" class="band stories"><div class="wrap">
+  <h2>Problems solved</h2>
+  <p class="lead">Production AI breaks in quiet ways. A few of the times I caught it.</p>
+  <div class="sgrid" id="sgrid"></div>
+</div></section>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:20px}
+.how h3{font-size:18px;margin-bottom:6px}
+.how p{color:var(--soft);font-size:15px}
+.skills{margin-top:36px;border-top:1px solid var(--line)}
+.skills div{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.skills b{font-size:15px}
+.skills span{font-size:15px;color:var(--soft)}
+@media(max-width:600px){.skills div{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="how" class="band"><div class="wrap">
+  <h2>How I work</h2>
+  <div class="how">
+    <div><h3>Proof before "done"</h3><p>Tests on every fix, and mutation testing on the important ones: I break the code on purpose to confirm a test catches it.</p></div>
+    <div><h3>Safe deploys</h3><p>A test gate on the server, a database backup, a health check and a one-line rollback, shipped outside busy hours.</p></div>
+    <div><h3>Logic in code, not prompts</h3><p>Facts, prices and arithmetic stay in code. The model handles language, not numbers.</p></div>
+    <div><h3>Written, every day</h3><p>An end-of-day report to the founder every working day, in business terms, across an 11-hour time difference.</p></div>
+  </div>
+  <div class="skills" id="skills"></div>
+</div></section>
+
+<style>
+.earlier{background:var(--mist)}
+.egrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px;margin-top:16px}
+.egrid h3{font-size:18px}
+.egrid .when{font-size:14px;color:var(--soft);margin:4px 0 8px}
+.egrid p{font-size:15px}
+</style>
+<section class="band earlier"><div class="wrap">
+  <h2>Before and beside</h2>
+  <div class="egrid">
+    <div><h3>Backend Automation Lead</h3><p class="when">Confidential startup, business funding and consulting · 2023–2025</p><p>Built the backend stack from scratch: Close CRM and Zoho CRM integration, lead flow automation, webhooks and ad tracking. Raised rep productivity and follow-up speed by 40% and stopped $10K+/month in wasted media spend with deduplicated tracking.</p></div>
+    <div><h3>Freelance media and tech consultant</h3><p class="when">Self-employed · 2016–2022</p><p>Set up trackers, postback chains, email DNS and CRMs for performance marketers, and deployed a dozen-plus native ad stacks end to end.</p></div>
+    <div><h3>Side projects</h3><p class="when">Ongoing</p><p>Polymarket and Binance trading bots in Python on AWS (on <a href="https://github.com/marvbautista">GitHub</a>), a Claude Code engineering setup with verification gates, and a home lab while I study for CompTIA Security+.</p></div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:#0b0b10;color:#fff}
+.contact h2{color:#fff}
+.contact p{color:#cfd6dc}
+.contact .btn{background:var(--green);color:#03140b}
+.contact .btn.alt{color:#fff;border-color:#fff;background:transparent}
+.contact .mail{font-size:18px;color:#fff;margin-top:16px}
+footer{font-size:13px;color:#8b949e;padding:16px max(5vw,16px);background:#0b0b10;text-align:center}
+</style>
+<section id="contact" class="band contact"><div class="wrap">
+  <h2>Let's talk</h2>
+  <p>Open to remote roles in AI engineering, automation and integrations, starting January 2027.</p>
+  <div class="btns">
+    <a class="btn" href="mailto:marvin.bautista23@gmail.com">Email me</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/mabautista/">LinkedIn</a>
+    <a class="btn alt" href="https://github.com/marvbautista">GitHub</a>
+  </div>
+  <p class="mail">marvin.bautista23@gmail.com</p>
+</div></section>
+<footer>Marvin Bautista · Manila, Philippines (UTC+8)</footer>
+
+<script>
+{
+const cases=[
+ {t:"WhatsApp sales agent for car dealerships",m:"Argentina · Oct–Dec 2026 · largest build",
+  p:"Car dealerships lose ad leads because nobody answers WhatsApp fast enough, in the evening or on weekends.",
+  b:["An AI agent on a WhatsApp Business number that answers ad leads in Argentine Spanish, says it's an AI, qualifies them and books a call","Books real free calendar slots through the CRM, moves the sales opportunity and sends reminders","Hands off to a person on request, after two unclear answers or on a reply to a follow-up, with a Telegram alert","Transcribes voice notes, filtering silence and phrases the transcriber invents from noise","Answers stock questions from the dealer's sheet, where code, not the AI, copies the price"],
+  r:"21 modules, 1,061 automated tests, scripted deploys with a test gate, backup, health check and one-line rollback. A kill switch tied to the number's Meta quality rating, plus hourly and daily caps.",
+  s:["TypeScript","Node.js","Claude API","Meta WhatsApp Cloud API","GoHighLevel API","SQLite","Groq Whisper","DigitalOcean"]},
+ {t:"AI phone setter “Grace”",m:"US · May–Aug 2026",
+  p:"New leads from ads go cold within minutes. Sales needed every lead called right away, at any hour.",
+  b:["A voice agent that calls each new lead within seconds of a form, qualifies them and books a call with sales","Retries in the lead's local business hours, post-call email and SMS, and a Stripe webhook that stops follow-ups once someone pays","Prompt improved through 13 versions from real call reviews: turn-taking, voicemail, dead air, pricing questions","A multi-tenant layer so agencies could get their own setter from an onboarding form"],
+  r:"Speed-to-lead watchdog and connect-rate analyzer. Protected the public form after bots tried to use it to make robocalls. TCPA calling windows, 10DLC registration and opt-out handling.",
+  s:["Retell AI","Twilio","n8n","GoHighLevel","Stripe","Cloudflare Turnstile"]},
+ {t:"Internal AI assistant “The Brain”",m:"Aug–Nov 2026",
+  p:"The team kept asking the same questions about leads and deals, and the answers lived in the CRM.",
+  b:["A Telegram and WhatsApp assistant that answers from live CRM data and sends a Monday report","Its own agent loop on the Claude API, chosen after evaluating an open-source framework","Role-based access per person, an audit row for every answer, and a confirmation step before any write"],
+  r:"Delivered in three weekly milestones with written acceptance criteria. Fixed wrong arithmetic by moving the counting into code and proved it with a regression set.",
+  s:["TypeScript","Claude API","Tool use","SQLite","Cloudflare Tunnel"]},
+ {t:"AI invoice filing",m:"For a property owner · Sep–Dec 2026",
+  p:"Invoices arrived by email and WhatsApp and had to be filed by hand into the right folders.",
+  b:["Claude reads each invoice, classifies it and files it into the right Google Drive folder","Keeps a register of vendors, tax IDs and line items in Google Sheets","Email intake on a Cloudflare Worker that rejects forged senders"],
+  r:"Compared Claude Sonnet and Opus on a real test set before choosing. Filed 27 invoices on day one and backfilled 36.",
+  s:["n8n","Claude API","Cloudflare Email Workers","Google Drive and Sheets APIs","WhatsApp webhooks"]},
+ {t:"Infrastructure and operations",m:"Apr–Dec 2026",
+  p:"About 60 automations had to keep running on a small budget, with no dedicated ops team.",
+  b:["Moved n8n from n8n Cloud to self-hosted, from SQLite to managed Postgres (about 70 seconds of downtime) and into Docker","At least 25 version upgrades, including the 2.x to 3.x jump, each with a snapshot and a rehearsed rollback","Moved a CRM key hardcoded in 39 workflows onto stored credentials and rotated it","A daily health check covering scheduled jobs, queues, errors, number quality and leads waiting for a person"],
+  r:"Handled an 11-hour webhook outage and a domain outage, recovered the lost leads, and added watchdogs so neither goes unnoticed again.",
+  s:["n8n","Docker","Postgres","DigitalOcean","Cloudflare","Linux","systemd"]}
+];
+document.getElementById('cases').innerHTML=cases.map(c=>`<article class="case"><div><h3>${c.t}</h3><p class="meta">${c.m}</p><div class="chips">${c.s.map(x=>`<span>${x}</span>`).join('')}</div></div><dl><div><dt>Problem</dt><dd>${c.p}</dd></div><div><dt>What I built</dt><dd><ul>${c.b.map(x=>`<li>${x}</li>`).join('')}</ul></dd></div><div><dt>Result</dt><dd>${c.r}</dd></div></dl></article>`).join('');
+
+const stories=[
+ {t:"Leads disappearing without an error",p:"Leads stopped reaching the phone agent and nothing failed. A deduplication step output nothing on an empty match, so every later step was skipped.",r:"Fixed it, rescued the 6 lost leads, and added detection for steps that return zero items."},
+ {t:"Three weeks missing from the sales board",p:"The sales lead said form leads weren't on her board. I measured before guessing: no workflow had ever created the opportunity after import.",r:"Added the step and backfilled 31 leads."},
+ {t:"A public form used to make robocalls",p:"Bots submitted foreign numbers to the “call me now” form, so the voice agent dialed them.",r:"Locked it down with a fixed demo number, deduplication, a per-IP limit and Turnstile."},
+ {t:"A health check that lied",p:"A new check printed green on a broken read, because a regex flag wasn't supported on that shell.",r:"Switched tools, made it fail loudly, and tested it against three fake failures."}
+];
+document.getElementById('sgrid').innerHTML=stories.map(s=>`<div class="story"><h3>${s.t}</h3><p>${s.p}</p><p class="res">${s.r}</p></div>`).join('');
+
+const skills=[
+ ["AI and LLMs","Claude API (Haiku, Sonnet, Opus), tool use, custom agent loops, evals and regression sets, guardrails in code"],
+ ["Voice and messaging","Retell AI, Twilio (voice, SMS, 10DLC, SIP), Meta WhatsApp Cloud API, ManyChat, Telegram bots"],
+ ["Programming","TypeScript, Node.js, JavaScript, SQL, Bash, some Python"],
+ ["Automation and CRM","n8n self-hosted, Make, Zapier, GoHighLevel API, Close CRM, Zoho CRM, Stripe"],
+ ["Infrastructure","DigitalOcean, Docker, Postgres, SQLite, Cloudflare (Workers, Tunnels, Turnstile), Linux, AWS"],
+ ["Security","Key rotation, webhook signatures, sender verification, encryption at rest, recurring security reviews"]
+];
+document.getElementById('skills').innerHTML=skills.map(s=>`<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
